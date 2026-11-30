@@ -3,7 +3,7 @@ export const CLIENTS = [
     id: 'ascend',
     name: 'Ascend',
     icon: '/ascend-icon.png',
-    scriptUrl: 'https://script.google.com/macros/s/AKfycbwEiL3jKHp9fPCsrhEZ8J6mqULfrAWs5RkaEDIihKGJzT0NtgUg1lEW0OO0JDBijcg/exec',
+    scriptUrl: 'https://script.google.com/macros/s/AKfycbxVGx20EAoLolO04XpVl8ouyf5reA8SDEaKQU7hVb_5FbkBBlefhcQUq-NDwynoUTH2/exec',
     pacificStone: false,
     hidden: false,
   },
